@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.12'",
@@ -56,15 +56,6 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/4a/e7/82da0a03e7ba5141f05cce0d302e6eed121ae055e0456ca228bf693984bc/asttokens-3.0.0.tar.gz", hash = "sha256:0dcd8baa8d62b0c1d118b399b2ddba3c4aff271d0d7a9e0d4c1681c79035bbc7", size = 61978, upload-time = "2024-11-30T04:30:14.439Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/25/8a/c46dcc25341b5bce5472c718902eb3d38600a903b14fa6aeecef3f21a46f/asttokens-3.0.0-py3-none-any.whl", hash = "sha256:e3078351a059199dd5138cb1c706e6430c05eff2ff136af5eb4790f9d28932e2", size = 26918, upload-time = "2024-11-30T04:30:10.946Z" },
-]
-
-[[package]]
-name = "atpublic"
-version = "5.1"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/fa/af/d5113daf3947044e43d74305cbd31502915c784e158c0c098db03ceeff17/atpublic-5.1.tar.gz", hash = "sha256:abc1f4b3dbdd841cc3539e4b5e4f3ad41d658359de704e30cb36da4d4e9d3022", size = 14670, upload-time = "2025-01-24T02:30:41.546Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/35/c1/6408177d6078e159fd3a2a53206e8d1d51ba30ef75ad016b19dada6952b4/atpublic-5.1-py3-none-any.whl", hash = "sha256:135783dbd887fbddb6ef032d104da70c124f2b44b9e2d79df07b9da5334825e3", size = 5209, upload-time = "2025-01-24T02:30:40.156Z" },
 ]
 
 [[package]]
@@ -1418,15 +1409,15 @@ wheels = [
 
 [[package]]
 name = "snowflake"
-version = "1.2.0"
+version = "1.13.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "snowflake-core" },
     { name = "snowflake-legacy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/65/4a/ba85f28b3162e39b56b4b93830c633bb3ed1e4a19f0111b28e5a449cba27/snowflake-1.2.0.tar.gz", hash = "sha256:b3ce3f8dee4867e661aa4dc9cb4c7d5078bbbef1d3e1f349ecf6a279b11c0444", size = 6040, upload-time = "2025-03-27T13:49:59.245Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f9/2a/afc63ef753363cf6731237e91c703dd482bfd4d964b8a3a27476e49eb28c/snowflake-1.13.0.tar.gz", hash = "sha256:5de29ddbf79885353dcb01b1f834a7ef4f4e107e06ab0af1160ef382274a2c68", size = 6183, upload-time = "2026-08-10T15:51:54.032Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/32/4a/9dd88741ef3a6bb0afbd14b54458db3218c9c0b995e454762a5433f261f7/snowflake-1.2.0-py3-none-any.whl", hash = "sha256:73d199df4e1f2366c088381ee92f054381c8c887e306cd0b2ca80889eaf2f4c5", size = 5633, upload-time = "2025-03-27T13:50:00.495Z" },
+    { url = "https://files.pythonhosted.org/packages/20/cd/9250d750504e76e16af5d4c767973e556dc527de8e0cb6c324e75826e238/snowflake-1.13.0-py3-none-any.whl", hash = "sha256:baa289f93147720015b5c783537b4df03c4cf3fee7654543aba3cd5f01c6d9b5", size = 5643, upload-time = "2026-08-10T15:51:53.024Z" },
 ]
 
 [[package]]
@@ -1473,10 +1464,10 @@ pandas = [
 
 [[package]]
 name = "snowflake-core"
-version = "1.2.0"
+version = "1.13.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "atpublic" },
+    { name = "certifi" },
     { name = "pydantic" },
     { name = "python-dateutil" },
     { name = "pyyaml" },
@@ -1484,9 +1475,9 @@ dependencies = [
     { name = "snowflake-connector-python" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/87/30/ca96da4f439a39ec56c8efd5c431772a6bf5638ee20bc3feaa9a3df00b8e/snowflake_core-1.2.0.tar.gz", hash = "sha256:381d2adf971700c508b380a3bafd8b306b5675e4cae67c3760c2d63b8ad547c4", size = 1330572, upload-time = "2025-03-27T13:50:00.003Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f8/87/5df5a2e7f5a977fc4d9c7614f0a6fe5bf4d50f2d20d4d738c5dc7d3e5d88/snowflake_core-1.13.0.tar.gz", hash = "sha256:20344dff84578c4cddc18eb2cde1977eb0affd414f9901e1b316ca3c07d99d59", size = 1115800, upload-time = "2026-08-10T15:51:53.078Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5d/5d/08534de29ac92ade53b5bda30d158dccd4cc28b163890830c51fb7b3f1c5/snowflake_core-1.2.0-py3-none-any.whl", hash = "sha256:97c04d2774d9e7b2a48388bb79ab1afec2057688e955de8dd9374aa71b8c3e9a", size = 1950002, upload-time = "2025-03-27T13:49:58.139Z" },
+    { url = "https://files.pythonhosted.org/packages/c0/39/78c013d6be6847e6f4e52e324db78ec8d67f1cd5c6cb5705e421a2b90b04/snowflake_core-1.13.0-py3-none-any.whl", hash = "sha256:ce9aba8621930d173e2f9f0e318c2f5c1214fef32643efc29c7501872800c682", size = 1866735, upload-time = "2026-08-10T15:51:51.655Z" },
 ]
 
 [[package]]
