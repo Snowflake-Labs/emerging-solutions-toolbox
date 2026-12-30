@@ -68,7 +68,7 @@ protobuf==5.27.2
 psutil==6.0.0
 ptyprocess==0.7.0
 pure-eval==0.2.2
-pyarrow==15.0.0
+pyarrow==26.0.1
 pycparser==2.22
 pydeck==0.9.1
 Pygments==2.18.0
